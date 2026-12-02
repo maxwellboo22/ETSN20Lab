@@ -1,0 +1,11 @@
+cat
+cat
+dog
+dogs
+cats
+dogs and cats
+bird
+ 
+cats
+ cat 
+cat cat cat cat cat
