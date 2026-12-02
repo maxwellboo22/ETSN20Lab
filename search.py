@@ -6,3 +6,6 @@ while True:
             for line in f:
                 if pattern in line:
                     print(line, end="")
+    elif command != "search":
+        print("Wrong command, correct format: search <pattern> <file>")
+    False
